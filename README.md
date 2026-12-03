@@ -195,4 +195,4 @@ docs/ MCD
 - pages d'erreur personnalisées (403, 404, 500)
 
 ## Auteurs
-Jilani Mohamed et Loïc Robert, ING2 CY Tech.
+Jilani Mohamed et Loïc Robert et Fgaier Aymen, ING2 CY Tech.
